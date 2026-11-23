@@ -1,6 +1,14 @@
 # Suivi publication SEO Sunelys
 
-Derniere verification : 2026-11-16.
+Derniere verification : 2026-11-23.
+
+## État actualisé au 23 novembre 2026
+
+S1 à S12 sont publiées. S12 a été publiée avec `6826e88` : les guides sur la collecte de photos DP et le tableau de suivi photovoltaïque, leur manifeste et leurs deux liens entrants. Le lot est limité à ces cinq fichiers.
+
+Vérification publique du 23 novembre : les deux routes S12 répondent HTTP 200, exposent leur canonical et la date du 23 novembre, et figurent dans le sitemap public. Node 22.23.0, 25 tests, build Astro, audit statique de 52 pages et `git diff --check` sont conformes avant publication.
+
+Écart conservé : le checkout principal reste ancien et modifié ; il n'a pas été réinitialisé. Git distant et site public concordent sur S12.
 
 ## État actualisé au 16 novembre 2026
 
