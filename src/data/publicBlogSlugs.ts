@@ -43,6 +43,9 @@ export const publicBlogSlugs = [
   // S11 published November 16, 2026
   "cacsi-autoconsommation-sans-injection-demarches",
   "dossier-edf-oa-incomplet-documents",
+  // S12 published November 23, 2026
+  "photos-declaration-prealable-panneaux-solaires",
+  "tableau-suivi-dossiers-photovoltaiques-installateur",
   // Already-live supporting articles
   "consuel-photovoltaique-delais-dossier",
   "declaration-prealable-panneaux-solaires-erreurs",

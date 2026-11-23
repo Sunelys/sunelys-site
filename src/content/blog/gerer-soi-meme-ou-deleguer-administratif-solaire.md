@@ -168,6 +168,8 @@ Orientez-vous vers une délégation plus globale. Le problème n'est alors plus 
 
 La page [gestion administrative photovoltaïque](/gestion-administrative-photovoltaique) détaille ce pilotage complet.
 
+Pour garder la visibilité, [structurez le tableau de suivi des dossiers](/blog/tableau-suivi-dossiers-photovoltaiques-installateur).
+
 ## Comment déléguer sans perdre la main
 
 Une délégation saine doit rendre les dossiers plus lisibles, pas moins lisibles. Pour cela, cinq règles sont indispensables.
