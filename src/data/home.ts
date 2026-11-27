@@ -2,7 +2,7 @@ const bookingUrl = import.meta.env.PUBLIC_BOOKING_URL || "https://calendly.com/c
 const leadFormAction = import.meta.env.PUBLIC_LEAD_FORM_ACTION || "/api/leads";
 
 export const homeSeo = {
-  title: "Gestion administrative photovoltaïque | Sunelys",
+  title: "Sunelys | Dossiers solaires pour installateurs photovoltaïques",
   description:
     "Sunelys reprend vos dossiers administratifs photovoltaïques : DP, Consuel, raccordement et aides. Tarifs fixes par dossier.",
 };
@@ -466,7 +466,7 @@ export const servicesSectionData = {
       decisionHint: "199 € au lieu de 208 € pour les deux prestations séparées, soit 9 € de différence.",
       benefit: "Un interlocuteur pour le dépôt mairie, le réseau et la conformité.",
       description: "Le pack réunit la DP à 119 € et le réseau + Consuel à 89 €. EDF OA et les aides restent des prestations distinctes.",
-      ctaLabel: "Voir le parcours complet", href: "/gestion-administrative-photovoltaique", track: "cta_service_parcours",
+      ctaLabel: "Déléguer mes dossiers photovoltaïques", href: "/gestion-administrative-photovoltaique", track: "cta_service_parcours",
     },
     {
       label: "Service 04",

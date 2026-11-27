@@ -86,7 +86,7 @@ export interface SeoPageData {
 export const seoPages: Record<string, SeoPageData> = {
   gestionAdministrative: {
     slug: "gestion_administrative",
-    metaTitle: "Gestion administrative photovoltaïque | Sunelys",
+    metaTitle: "Gestion administrative photovoltaïque pour installateurs | Sunelys",
     metaDescription:
       "Installateurs : déléguez la gestion administrative photovoltaïque, DP, Enedis et Consuel. 199 € HT par dossier, hors frais des organismes, sans abonnement.",
     heroTitle: "Gestion administrative photovoltaïque : déléguez vos dossiers.",
@@ -1239,7 +1239,7 @@ export const seoPages: Record<string, SeoPageData> = {
       "Tarifs DP photovoltaïque Sunelys: formule complète 119 EUR HT, raccordement + Consuel 89 EUR HT, parcours DP + réseau 199 EUR HT.",
     heroTitle: "Tarif déclaration préalable photovoltaïque pour installateurs",
     heroSubtitle:
-      "Sunelys propose des tarifs au dossier pour les installateurs: DP complète avec dépôt et suivi, raccordement + Consuel ou parcours DP, Enedis et Consuel.",
+      "Pour un chantier photovoltaïque, la déclaration préalable complète coûte 119 € HT par dossier. Vous validez les éléments techniques ; Sunelys prépare les pièces, dépose la demande et suit les échanges avec la mairie.",
     fitTitle: "Quand vous voulez un coût clair par DP avant de déléguer.",
     fitIntro:
       "Cette page aide les installateurs à évaluer le budget de sous-traitance DP avant de confier un flux régulier à Sunelys.",

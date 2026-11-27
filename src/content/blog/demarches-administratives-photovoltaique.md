@@ -141,6 +141,6 @@ Sunelys propose aux installateurs trois périmètres, sans abonnement obligatoir
 - **Raccordement Enedis + Consuel : 89 € HT par dossier**, pour coordonner le volet administratif de ces deux démarches.
 - **DP + Enedis + Consuel : 199 € HT par dossier**, pour réunir les trois étapes.
 
-EDF OA et les aides sont des prestations distinctes ; les frais des organismes sont précisés séparément avant engagement. Les [tarifs et conditions de prise en charge](/tarifs) permettent de choisir le bon périmètre.
+EDF OA et les aides sont des prestations distinctes ; les frais des organismes sont précisés séparément avant engagement. Pour un chantier précis, [choisissez la démarche à déléguer](/services), puis [comparez les tarifs par dossier](/tarifs).
 
 Pour commencer, utilisez la [checklist gratuite du dossier photovoltaïque](/ressources/checklist-dossier-photovoltaique). Elle permet de repérer ce qui est prêt et ce qui manque, puis d'imprimer la liste ou de télécharger le tableau CSV. Pour confier un dossier, [indiquez-nous la démarche et votre situation](/contact?source=guide-demarches-photovoltaique#contact-form).
