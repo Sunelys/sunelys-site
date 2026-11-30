@@ -209,6 +209,8 @@ const serviceInterestBySlug: Record<string, string> = {
 
 const serviceInterest = serviceInterestBySlug[data.slug] || data.heroTitle;
 const isGestionLanding = data.slug === "gestion_administrative";
+const isDpPricing = data.slug === "tarif_declaration_prealable";
+const quickFormId = `service-quick-${data.slug}`;
 const isCompactService = ["consuel_photovoltaique", "declaration_prealable", "raccordement_enedis", "gestion_administrative", "sous_traitance_declaration_prealable"].includes(data.slug);
 const signatureVariant = data.slug.includes("tarif")
   ? "pricing"
@@ -295,6 +297,13 @@ const visualKind = serviceVisuals[data.slug as keyof typeof serviceVisuals] ?? "
       <p class="kicker">Service administratif photovoltaïque</p>
       <h1>{data.heroTitle}</h1>
       <p>{data.heroSubtitle}</p>
+      {isDpPricing && (
+        <div class="hero-actions">
+          <a class="btn btn-accent" href={`#${quickFormId}`} data-track="tarif_dp_confier_premiere_dp">
+            Confier ma première DP
+          </a>
+        </div>
+      )}
 
       {
         data.conversionOffer && (
@@ -361,9 +370,11 @@ const visualKind = serviceVisuals[data.slug as keyof typeof serviceVisuals] ?? "
       </div>}
 
       <div class="hero-actions">
-        <a class="btn btn-accent" href={`#service-quick-${data.slug}`} data-track={`cta_${data.slug}_hero`}>
-          {heroPrimaryLabel}
-        </a>
+        {!isDpPricing && (
+          <a class="btn btn-accent" href={`#${quickFormId}`} data-track={`cta_${data.slug}_hero`}>
+            {heroPrimaryLabel}
+          </a>
+        )}
         <a class="btn btn-secondary" href={heroSecondaryCta.href} data-track={`cta_${data.slug}_hero_services`}>
           {heroSecondaryCta.label}
         </a>
@@ -372,7 +383,8 @@ const visualKind = serviceVisuals[data.slug as keyof typeof serviceVisuals] ?? "
 
     <aside class="hero-aside" data-reveal-item>
       <article
-        id={`service-quick-${data.slug}`}
+        id={quickFormId}
+        tabindex={isDpPricing ? -1 : undefined}
         class="hero-lead-card"
         aria-label="Demande de cadrage rapide"
         data-track-view="service_quick_form_view"

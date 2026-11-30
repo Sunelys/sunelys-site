@@ -66,7 +66,7 @@ Ce texte ne doit être repris que si chaque information correspond au chantier. 
 | Nombre et implantation des modules | Plan de toiture et implantation validée | Utiliser une ancienne variante commerciale |
 | Aspect et dimensions visibles | Fiche module, fixation et représentation après travaux | Décrire une pose intégrée si le projet est en surimposition |
 
-Si vous préparez vous-même le dossier, utilisez la [checklist des pièces à réunir](/ressources/checklist-dossier-photovoltaique). Si vous êtes installateur et préférez confier la préparation, le dépôt et le suivi en mairie : [voir le tarif d’une DP complète](/tarif-declaration-prealable-photovoltaique).
+Si vous préparez vous-même le dossier, utilisez la [checklist des pièces à réunir](/ressources/checklist-dossier-photovoltaique). Si vous êtes installateur et préférez confier la préparation, le dépôt et le suivi en mairie : <a href="/tarif-declaration-prealable-photovoltaique" data-track="cerfa_tarif_dp_exemple">voir le tarif d’une DP complète</a>.
 
 ## Quel Cerfa utiliser pour des panneaux solaires ?
 

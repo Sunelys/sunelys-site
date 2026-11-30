@@ -46,6 +46,7 @@ const defaultPricingLink = {
   description: "Comparer les périmètres de prise en charge selon votre organisation.",
 };
 const pricingLink = pricingLinkByService[primaryServiceHref] ?? defaultPricingLink;
+const isCerfaGuide = frontmatter.slug === "cerfa-declaration-prealable-panneaux-solaires";
 const articleBusinessLinks = [
   {
     href: primaryServiceHref,
@@ -286,12 +287,13 @@ const breadcrumbs = [
         </div>
         <h1>{frontmatter.displayTitle ?? frontmatter.title}</h1>
         <p class="article-lead">{frontmatter.description}</p>
-        {frontmatter.slug === "cerfa-declaration-prealable-panneaux-solaires" && (
+        {isCerfaGuide && (
           <aside class="official-answer" aria-label="Formulaire officiel">
             <strong>Le formulaire : Cerfa 16702*03</strong>
             <p>Référence vérifiée le 2 octobre 2026 pour la déclaration préalable de constructions et travaux. Le formulaire doit être accompagné des pièces adaptées au projet.</p>
             <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/R2028">Accéder au formulaire officiel et à sa notice →</a>
-            <p>Installateur ? <a href="/sous-traitance-declaration-prealable-solaire">Confier la préparation et le suivi de vos DP à Sunelys</a>.</p>
+            <p>Installateur ? <a href="/tarif-declaration-prealable-photovoltaique" data-track="cerfa_tarif_dp_encadre">Voir la DP complète à 119 € HT</a>.</p>
+            <p><a href="/sous-traitance-declaration-prealable-solaire" data-track="cerfa_sous_traitance_encadre">Voir ce que Sunelys prend en charge</a>.</p>
           </aside>
         )}
         <details class="article-brief-toggle"><summary>Les points traités dans ce guide</summary><div class="article-brief" aria-label="Ce que ce guide permet de faire">
@@ -489,7 +491,7 @@ const breadcrumbs = [
       <div class="resource-links">
         {
           articleBusinessLinks.map((link, index) => (
-            <a href={link.href} data-track="cta_article_business_path" data-track-label={link.label}>
+            <a href={link.href} data-track={isCerfaGuide && link === pricingLink ? "cerfa_tarif_dp_ressources" : "cta_article_business_path"} data-track-label={link.label}>
               <small>{String(index + 1).padStart(2, "0")}</small>
               <span>{link.label}</span>
               <p>{link.description}</p>
